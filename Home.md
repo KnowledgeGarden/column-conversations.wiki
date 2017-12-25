@@ -17,6 +17,13 @@ Data is stored in tiny JSON text files, one for each node.
 * Implement New Con
 * Add the ability to save new node files in conversation_model.js
 
+## Future
+While this project started mostly as an exercise in learning HTML-CSS, for which it is yet to be a sterling example (lots of learning left), it could be turned into an online presence by adding user accounts, authentication, and a few other things. Nice to have features include:
+* Full text search (probably means migrating the entire platform to Solr or ElasticSearch)
+* Tags
+* Node cross-linking (wiring a spider's web of coherence relations among nodes in many conversations)
+* Landing page display of recent changes
+
 ## Steps to use
 1. Clone this repo
 2. npm install
