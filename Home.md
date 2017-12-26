@@ -10,7 +10,7 @@ There is an interest in doing online [IBIS](https://en.wikipedia.org/wiki/Issue-
 Plus one added column
 * Tags
 
-Columns are scrollable right and left.
+Columns are scrollable right and left. Individual response node columns scroll vertically.
 
 Clicking on any node in any column pivots the view such that the chosen node is presented at the top, and any responses it may have are displayed below.
 
@@ -35,6 +35,7 @@ While this project started mostly as an exercise in learning HTML-CSS, for which
 * To make the columns more useful, make the column space be right-left scrollable: that adds more room for columns and those columns can be wider.
 * Add more columns for added features
 * Bookmarks
+* Rich-text editing
 * Consider adapting the code to Electron to make it a semantic desktop capable of synching with the web
 
 ## Steps to use
