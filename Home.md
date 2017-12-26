@@ -25,17 +25,16 @@ Data is stored in tiny JSON text files, one for each node.
 * Implement Notes
 * Implement References
 * Implement Tags
-* Add the ability to save new node files in conversation_model.js
 
 ## Future
 While this project started mostly as an exercise in learning HTML-CSS, for which it is yet to be a sterling example (lots of learning left), it could be turned into an online presence by adding user accounts, authentication, and a few other things. Nice to have features include:
 * Full text search (probably means migrating the entire platform to Solr or ElasticSearch)
 * Node cross-linking (wiring a spider's web of coherence relations among nodes in many conversations)
 * Landing page display of recent changes
-* To make the columns more useful, make the column space be right-left scrollable: that adds more room for columns and those columns can be wider.
-* Add more columns for added features
+* To make the columns more useful, make the column space be right-left scrollable: that adds more room for columns and those columns can be wider. -- Done!
+* Add more columns for added features -- Done!
 * Bookmarks
-* Rich-text editing
+* Rich-text editing -- Done!
 * Consider adapting the code to Electron to make it a semantic desktop capable of synching with the web
 
 ## Steps to use
