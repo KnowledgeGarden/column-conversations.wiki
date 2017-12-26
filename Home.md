@@ -23,6 +23,13 @@ While this project started mostly as an exercise in learning HTML-CSS, for which
 * Tags
 * Node cross-linking (wiring a spider's web of coherence relations among nodes in many conversations)
 * Landing page display of recent changes
+* To make the columns more useful, make the column space be right-left scrollable: that adds more room for columns and those columns can be wider.
+* Add more columns for added features
+* Notes
+* References
+* Tags
+* Bookmarks
+* Consider adapting the code to Electron to make it a semantic desktop capable of synching with the web
 
 ## Steps to use
 1. Clone this repo
