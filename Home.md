@@ -17,7 +17,7 @@ Clicking on any node in any column pivots the view such that the chosen node is 
 Data is stored in tiny JSON text files, one for each node.
 
 ## TODO
-* Implement New Conversation
+* Implement New Conversation--Done!
 * Implement New Question
 * Implement New Answer
 * Implement New Pro
