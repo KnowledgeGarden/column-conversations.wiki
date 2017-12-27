@@ -18,12 +18,12 @@ Data is stored in tiny JSON text files, one for each node.
 
 ## TODO
 * Implement New Conversation--Done!
-* Implement New Question
-* Implement New Answer
-* Implement New Pro
-* Implement New Con
-* Implement Notes
-* Implement References
+* Implement New Question--Done!
+* Implement New Answer--Done!
+* Implement New Pro--Done!
+* Implement New Con--Done!
+* Implement Notes--Done!
+* Implement References--Done!
 * Implement Tags
 
 ## Future
