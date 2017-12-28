@@ -15,6 +15,10 @@ Columns are scrollable right and left. Individual response node columns scroll v
 Clicking on any node in any column pivots the view such that the chosen node is presented at the top, and any responses it may have are displayed below.
 
 Data is stored in tiny JSON text files, one for each node.
+
+## Prototype online
+The prototype is online [here](http://www.topicquests.net:3333/) on a weak, possibly unreliable server.
+
 ## Authentication
 The system now has a very simple authentication mechanism, precursor to a full Authentication system later.
 This system uses user _handles_ and a _single secret password_. Valid handles are stored in the config.json file, along with the password.
