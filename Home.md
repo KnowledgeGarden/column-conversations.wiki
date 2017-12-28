@@ -15,6 +15,11 @@ Columns are scrollable right and left. Individual response node columns scroll v
 Clicking on any node in any column pivots the view such that the chosen node is presented at the top, and any responses it may have are displayed below.
 
 Data is stored in tiny JSON text files, one for each node.
+## Authentication
+The system now has a very simple authentication mechanism, precursor to a full Authentication system later.
+This system uses user _handles_ and a _single secret password_. Valid handles are stored in the config.json file, along with the password.
+
+As the platform is crafted now, no controls such as New Conversation, or Response buttons are available until a user is authenticated.  If authentication fails, there will be an _Authentication failed_ message. If authentication succeeded, three is no evidence of success other than visible controls. As I said, this is really simple system.
 
 ## TODO
 * Implement New Conversation--Done!
