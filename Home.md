@@ -21,6 +21,8 @@ This system uses user _handles_ and a _single secret password_. Valid handles ar
 
 As the platform is crafted now, no controls such as New Conversation, or Response buttons are available until a user is authenticated.  If authentication fails, there will be an _Authentication failed_ message. If authentication succeeded, three is no evidence of success other than visible controls. As I said, this is really simple system.
 
+**It is strongly urged to set those config settings to something else when you install.**
+
 ## TODO
 * Implement New Conversation--Done!
 * Implement New Question--Done!
