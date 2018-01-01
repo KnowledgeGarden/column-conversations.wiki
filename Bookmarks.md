@@ -1,8 +1,13 @@
 ## Using the Bookmark App
 An app is added which creates a node of type BookmarkNodeType. The app is driven by a browser bookmarklet, a short snippet of javascript.
 ## Bookmarklet
+This code opens a tag edit form in the same window:
 <pre>
 javascript:location.href='http://localhost:3000/bookmark/new?url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title)
+</pre>
+This code opens a tag edit form in a new window
+<pre>
+javascript:window.open('http://localhost:3000/bookmark/new?url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title),'_blank')
 </pre>
 Steps
 1. Copy and paste that javascript into your browser's new bookmark editor and give it the bookmark a name. Save it.
