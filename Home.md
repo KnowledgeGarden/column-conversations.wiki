@@ -41,10 +41,10 @@ As the platform is crafted now, no controls such as New Conversation, or Respons
 While this project started mostly as an exercise in learning HTML-CSS, for which it is yet to be a sterling example (lots of learning left), it could be turned into an online presence by adding user accounts, authentication, and a few other things. Nice to have features include:
 * Full text search (probably means migrating the entire platform to Solr or ElasticSearch)
 * Node cross-linking (wiring a spider's web of coherence relations among nodes in many conversations)
-* Landing page display of recent changes
+* Landing page display of recent changes -- Done!
 * To make the columns more useful, make the column space be right-left scrollable: that adds more room for columns and those columns can be wider. -- Done!
 * Add more columns for added features -- Done!
-* Bookmarks
+* Bookmarks -- Done!
 * Rich-text editing -- Done!
 * Consider adapting the code to Electron to make it a semantic desktop capable of synching with the web
 
